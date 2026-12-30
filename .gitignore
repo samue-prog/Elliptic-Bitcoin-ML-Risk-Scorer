@@ -1,0 +1,19 @@
+# Raw datasets & trained binary models
+data/raw/*.csv
+data/raw/*.zip
+models/*.joblib
+
+# Generated outputs & temporary real-time alert logs
+outputs/*.csv
+outputs/*.json
+outputs/alerts/*.jsonl
+outputs/alerts/*.csv
+outputs/alerts/*.log
+
+# Environment, secrets, cache & IDE
+.env
+*.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/

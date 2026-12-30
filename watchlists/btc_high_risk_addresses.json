@@ -1,0 +1,17 @@
+{
+  "12QtD5BFwRsdNsAZY76UVE1xyCGNTojH9h": {
+    "tag": "OFAC_SDN_SDNTK_Entity_1",
+    "category": "OFAC Sanctioned Bitcoin Address",
+    "risk_level": "CRITICAL"
+  },
+  "1Kuf2Rd8mDyAViwBozGTNYnvWL8uYFrkVo": {
+    "tag": "OFAC_SDN_Entity_2",
+    "category": "OFAC Sanctioned Bitcoin Address",
+    "risk_level": "CRITICAL"
+  },
+  "13f59kUM5FU8MfTG7DCEugYarDhSD7XCoC": {
+    "tag": "OFAC_SDN_SDNTK_Entity_3",
+    "category": "OFAC Sanctioned Bitcoin Address",
+    "risk_level": "CRITICAL"
+  }
+}
